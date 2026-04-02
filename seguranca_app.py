@@ -1708,10 +1708,10 @@ HTML_CONTENT = r"""<!DOCTYPE html>
 <!-- ── FOOTER ── -->
 <footer>
   <div>
-    <span>Análise Combinatória: Segurança e Possibilidades</span> — Matemática Discreta · Turma 30+
+    <span>Análise Combinatória: Segurança e Possibilidades</span> — Gleise - Claundinei - Isabella - Marcio
   </div>
   <div style="margin-top:8px; opacity:0.5">
-    Desenvolvido como material educacional interativo
+    Desenvolvido por Claudinei Feliz
   </div>
 </footer>
 
@@ -2090,7 +2090,7 @@ def main():
 
     print("=" * 60)
     print("  Análise Combinatória: Segurança e Possibilidades")
-    print("  Matemática Discreta — Turma 30+")
+    print("  Matemática Discreta — Gleise -Claudinei -Isabela - ")
     print("=" * 60)
     print(f"\n  Abrindo aplicação em: {tmp.name}")
     print("\n  Funcionalidades:")
